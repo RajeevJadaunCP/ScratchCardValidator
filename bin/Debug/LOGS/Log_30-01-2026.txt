@@ -1,0 +1,316 @@
+[11:42:55] -> Scartch Card Tool is running...
+
+[11:42:57] -> User 'CPadmin1123' has logged into the system.
+
+[11:42:57] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:42:59] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[11:43:38] -> 'CPadmin1123' moved on Label Tab.
+
+[11:43:39] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:43:43] -> User has logged out of the system.
+
+[11:43:47] -> Scartch Card Tool is running...
+
+[11:43:48] -> User 'CPadmin1123' has logged into the system.
+
+[11:43:48] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:46:51] -> Scartch Card Tool is running...
+
+[11:46:55] -> User 'CPadmin1123' has logged into the system.
+
+[11:46:55] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:47:36] -> 'CPadmin1123' moved on Label Tab.
+
+[11:50:12] -> Scartch Card Tool is running...
+
+[11:50:13] -> User 'CPadmin1123' has logged into the system.
+
+[11:50:13] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:50:15] -> 'CPadmin1123' moved on Label Tab.
+
+[11:54:32] -> Scartch Card Tool is running...
+
+[11:54:35] -> User 'CPadmin1123' has logged into the system.
+
+[11:54:35] -> 'CPadmin1123' moved on Upload Tab.
+
+[11:54:48] -> 'CPadmin1123' Faced an issues during loading data from database There is no row at position 0.
+
+[11:54:52] -> 'CPadmin1123' Faced an issues during loading data from database There is no row at position 0.
+
+[11:55:05] -> 'CPadmin1123' Faced an issues during loading data from database There is no row at position 0.
+
+[11:55:28] -> 'CPadmin1123' moved on Label Tab.
+
+[11:59:51] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:00:04] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:00:08] -> 'CPadmin1123' moved on Label Tab.
+
+[12:03:26] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:03:27] -> 'CPadmin1123' moved on Report Tab.
+
+[12:03:29] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:03:29] -> 'CPadmin1123' moved on Report Tab.
+
+[12:03:30] -> 'CPadmin1123' moved on Label Tab.
+
+[12:03:30] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:03:40] -> User has logged out of the system.
+
+[12:05:29] -> Scartch Card Tool is running...
+
+[12:05:33] -> User 'CPadmin1123' has logged into the system.
+
+[12:05:33] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:05:35] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:06:16] -> Scartch Card Tool is running...
+
+[12:06:17] -> User 'CPadmin1123' has logged into the system.
+
+[12:06:18] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:06:20] -> 'CPadmin1123' moved on Label Tab.
+
+[12:06:34] -> 'CPadmin1123' moved on Report Tab.
+
+[12:06:35] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:06:44] -> User has logged out of the system.
+
+[12:07:54] -> Scartch Card Tool is running...
+
+[12:07:55] -> User 'CPadmin1123' has logged into the system.
+
+[12:07:55] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:08:42] -> Scartch Card Tool is running...
+
+[12:08:44] -> User 'CPadmin1123' has logged into the system.
+
+[12:08:44] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:08:58] -> User has logged out of the system.
+
+[12:10:28] -> Scartch Card Tool is running...
+
+[12:10:30] -> User 'CPadmin1123' has logged into the system.
+
+[12:10:30] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:10:38] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:10:56] -> 'CPadmin1123' moved on Label Tab.
+
+[12:10:59] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:11:56] -> 'CPadmin1123' moved on Label Tab.
+
+[12:14:17] -> 'CPadmin1123' moved on Report Tab.
+
+[12:14:34] -> 'CPadmin1123' has dowmnloaded the report for  1234_Outter VS Inner
+
+[12:20:24] -> 'CPadmin1123' has dowmnloaded the report for  1234_Pellet VS Outter
+
+[12:22:59] -> 'CPadmin1123' moved on Label Tab.
+
+[12:23:00] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:23:02] -> 'CPadmin1123' moved on Label Tab.
+
+[12:23:03] -> 'CPadmin1123' moved on Report Tab.
+
+[12:23:03] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[12:23:04] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:23:06] -> User has logged out of the system.
+
+[12:29:33] -> Scartch Card Tool is running...
+
+[12:29:34] -> User 'CPadmin1123' has logged into the system.
+
+[12:29:34] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:29:42] -> 'CPadmin1123' Faced an issues during deletion of the records fileswise Invalid object name 'ScratchCardValidator'.
+
+[12:29:48] -> User has logged out of the system.
+
+[12:30:43] -> Scartch Card Tool is running...
+
+[12:30:45] -> User 'CPadmin1123' has logged into the system.
+
+[12:30:45] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:30:56] -> 'CPadmin1123' has deleted all the records where PO is  and File is 1234.
+
+[12:31:12] -> 'CPadmin1123' has deleted all the records where PO is  and File is 123.
+
+[12:31:49] -> Scartch Card Tool is running...
+
+[12:31:50] -> User 'CPadmin1123' has logged into the system.
+
+[12:31:50] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:11:52] -> Scartch Card Tool is running...
+
+[15:15:30] -> User 'CPadmin1123' has logged into the system.
+
+[15:15:30] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:15:35] -> 'CPadmin1123' moved on Label Tab.
+
+[15:15:38] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[15:16:17] -> 'CPadmin1123' moved on Label Tab.
+
+[15:16:32] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:17:03] -> 'CPadmin1123' moved on Label Tab.
+
+[15:30:05] -> Scartch Card Tool is running...
+
+[15:30:07] -> User 'CPadmin1123' has logged into the system.
+
+[15:30:07] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:30:10] -> 'CPadmin1123' moved on Label Tab.
+
+[15:36:53] -> Scartch Card Tool is running...
+
+[15:36:57] -> User 'CPadmin1123' has logged into the system.
+
+[15:36:57] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:37:00] -> 'CPadmin1123' moved on Label Tab.
+
+[15:42:25] -> Scartch Card Tool is running...
+
+[15:42:28] -> User 'CPadmin1123' has logged into the system.
+
+[15:42:28] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:42:30] -> 'CPadmin1123' moved on Label Tab.
+
+[15:51:51] -> Scartch Card Tool is running...
+
+[15:51:53] -> User 'CPadmin1123' has logged into the system.
+
+[15:51:53] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:51:56] -> 'CPadmin1123' moved on Label Tab.
+
+[15:52:37] -> User has logged out of the system.
+
+[15:56:59] -> Scartch Card Tool is running...
+
+[15:57:02] -> User 'CPadmin1123' has logged into the system.
+
+[15:57:02] -> 'CPadmin1123' moved on Upload Tab.
+
+[15:57:04] -> 'CPadmin1123' moved on Label Tab.
+
+[15:59:33] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:00:47] -> 'CPadmin1123' has deleted all the records where PO is  and File is 1245.
+
+[16:01:15] -> 'CPadmin1123' moved on Label Tab.
+
+[16:06:15] -> Scartch Card Tool is running...
+
+[16:06:16] -> User 'CPadmin1123' has logged into the system.
+
+[16:06:16] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:06:21] -> 'CPadmin1123' moved on Label Tab.
+
+[16:29:43] -> Scartch Card Tool is running...
+
+[16:30:09] -> User 'CPadmin1123' has logged into the system.
+
+[16:30:09] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:30:24] -> 'CPadmin1123' has deleted all the records where PO is  and File is 12458.
+
+[16:30:48] -> 'CPadmin1123' moved on Label Tab.
+
+[16:31:39] -> Scartch Card Tool is running...
+
+[16:31:40] -> User 'CPadmin1123' has logged into the system.
+
+[16:31:40] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:31:41] -> 'CPadmin1123' moved on Label Tab.
+
+[16:36:22] -> Scartch Card Tool is running...
+
+[16:36:24] -> User 'CPadmin1123' has logged into the system.
+
+[16:36:24] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:36:26] -> 'CPadmin1123' moved on Label Tab.
+
+[16:38:19] -> Scartch Card Tool is running...
+
+[16:38:20] -> User 'CPadmin1123' has logged into the system.
+
+[16:38:20] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:38:29] -> 'CPadmin1123' has deleted all the records where PO is  and File is 123.
+
+[16:38:46] -> 'CPadmin1123' moved on Label Tab.
+
+[16:39:31] -> User has logged out of the system.
+
+[16:39:44] -> Scartch Card Tool is running...
+
+[16:39:46] -> User 'CPadmin1123' has logged into the system.
+
+[16:39:46] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:39:47] -> 'CPadmin1123' moved on Label Tab.
+
+[16:40:17] -> 'CPadmin1123' moved on Report Tab.
+
+[16:40:22] -> 'CPadmin1123' moved on Label Tab.
+
+[16:40:28] -> 'CPadmin1123' moved on Customer Configuration Tab.
+
+[16:40:28] -> 'CPadmin1123' moved on Report Tab.
+
+[16:40:40] -> 'CPadmin1123' has dowmnloaded the report for  123_Inner VS Card
+
+[16:49:35] -> Scartch Card Tool is running...
+
+[16:49:36] -> User 'CPadmin1123' has logged into the system.
+
+[16:49:36] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:49:38] -> 'CPadmin1123' moved on Report Tab.
+
+[16:49:45] -> 'CPadmin1123' Faced an issues during dowmnloading the report Invalid column name 'ReelQty'.
+
+[16:50:04] -> Scartch Card Tool is running...
+
+[16:50:05] -> User 'CPadmin1123' has logged into the system.
+
+[16:50:05] -> 'CPadmin1123' moved on Upload Tab.
+
+[16:50:08] -> 'CPadmin1123' moved on Report Tab.
+
+[16:50:16] -> 'CPadmin1123' has dowmnloaded the report for  123_Inner VS Card
+
+[16:50:44] -> User has logged out of the system.
+

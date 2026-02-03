@@ -1,0 +1,24 @@
+[12:22:55] -> Scartch Card Tool is running...
+
+[12:23:01] -> User has logged out of the system.
+
+[12:59:21] -> Scartch Card Tool is running...
+
+[12:59:37] -> User 'CPadmin1123' has logged into the system.
+
+[12:59:37] -> 'CPadmin1123' moved on Upload Tab.
+
+[12:59:40] -> 'CPadmin1123' moved on Label Tab.
+
+[13:00:06] -> 'CPadmin1123' moved on Report Tab.
+
+[13:00:18] -> 'CPadmin1123' moved on Label Tab.
+
+[13:00:42] -> 'CPadmin1123' moved on Report Tab.
+
+[13:00:52] -> 'CPadmin1123' has dowmnloaded the report for  123_Outter VS Inner
+
+[13:08:53] -> 'CPadmin1123' moved on Label Tab.
+
+[13:40:27] -> User has logged out of the system.
+
